@@ -8,6 +8,7 @@ This is based on the default guide for Ubuntu on [Nicehash Build Guide](https://
 
 ### Install Pertinent required libraries:
 Start a terminal on your linux machine and type the following:
+
 `sudo yum install git ncurses-devel autoconf pkgconfig glibc gcc-c++ git wget zlib-devel patch libtool -y`
 
 The above command will install compilers and libraries, it will skip the items you already have installed.
