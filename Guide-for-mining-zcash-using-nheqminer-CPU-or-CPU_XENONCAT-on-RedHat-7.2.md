@@ -120,7 +120,7 @@ You should have installed zcash s/w where you created your t_address and z_addre
 
 Now Run it:
 
-`./nheqminer_cpu_xenoncat -l stratum.zcash.nicehash.com:3357 -u t1cxshUWsTtxv2Oyuw3D2aafwinhaQ -t 6`
+`./nheqminer_cpu_xenoncat -l stratum.zcash.nicehash.com:3357 -u my_t_address -t 6`
 
 **If you build nheqminer_cpu:**
 
@@ -128,7 +128,7 @@ Now Run it:
 
 Now Run it:
 
-`./nheqminer_cpu -l stratum.zcash.nicehash.com:3357 -u t1cxshUWsTtxv2Oyuw3D2aafwinhaQ -t 6`
+`./nheqminer_cpu -l stratum.zcash.nicehash.com:3357 -u my_t_address -t 6`
 
 
 **Note: substitute your t_address in the command above**
