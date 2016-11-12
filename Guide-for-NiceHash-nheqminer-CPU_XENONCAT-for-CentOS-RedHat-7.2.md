@@ -113,6 +113,28 @@ The above command will download the nheqminer mining software to your current (h
 `make -j $(nproc)`
 
 ### Starting the miner
+You should have installed zcash s/w where you created your t_address and z_address etc etc. You know your t_address. You also know how many CPU cores you have. 'nproc' command in your terminal window should give you the result as well. Say, I have 8 cores, i.e. dual quad core cpu. I would like to use 6 cores to mine. I can start mining now. Open up a terminal window and type the following code:
+
+**If you build nheqminer_cpu_xenoncat:**
+
+`cd nheqminer/Linux_cmake/nheqminer_cpu_xenoncat`
+
+Now Run it:
+`./nheqminer_cpu_xenoncat -l stratum.zcash.nicehash.com:3357 -u t1cxshUW4YmNZsTtxv2Oyuw3D2aafwinhaQ -t 6`
+
+**If you build nheqminer_cpu:**
+
+`cd nheqminer/Linux_cmake/nheqminer_cpu`
+
+Now Run it:
+`./nheqminer_cpu -l stratum.zcash.nicehash.com:3357 -u t1cxshUW4YmNZsTtxv2Oyuw3D2aafwinhaQ -t 6`
+
+
+**Note: substitute your t_address in the command above**
+**Disclaimer: This doc is unofficial and only here to help you. Use it at your own risk**
+
+
+
 
 
 
