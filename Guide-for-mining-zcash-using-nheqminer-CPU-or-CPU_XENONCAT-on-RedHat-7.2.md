@@ -119,6 +119,7 @@ You should have installed zcash s/w where you created your t_address and z_addre
 `cd nheqminer/Linux_cmake/nheqminer_cpu_xenoncat`
 
 Now Run it:
+
 `./nheqminer_cpu_xenoncat -l stratum.zcash.nicehash.com:3357 -u t1cxshUW4YmNZsTtxv2Oyuw3D2aafwinhaQ -t 6`
 
 **If you build nheqminer_cpu:**
@@ -126,6 +127,7 @@ Now Run it:
 `cd nheqminer/Linux_cmake/nheqminer_cpu`
 
 Now Run it:
+
 `./nheqminer_cpu -l stratum.zcash.nicehash.com:3357 -u t1cxshUW4YmNZsTtxv2Oyuw3D2aafwinhaQ -t 6`
 
 
