@@ -1,4 +1,4 @@
-# nheqminer_CPU_XENONCAT/nheqminer_CPU Guide for Redhat/CentOS 7.2
+# ffffffnheqminer_CPU_XENONCAT/nheqminer_CPU Guide for Redhat/CentOS 7.2
 This is based on the default guide for Ubuntu on [Nicehash Build Guide](https://github.com/nicehash/nheqminer). I wrote this because there are some subtleties in building mining software on Redhat/CentOS 7.2, also, I'm sure you can use this guide to build Nicehash mining software on versions < 7.2. Note that this is the unofficial guide, I made it because I ran into issues with Boost libraries which weren't available on stock repositories. We will building it in the following order:
 
 * Install pertinent required libraries which are available on stock repositories.
